@@ -5,7 +5,7 @@
 ### 2 - Enter game type
 (Anything will do, for example Nine Ball)
 ### 3 - Fargo Scores
-For each level of chips (8 through 3), enter the Fargo score corresponds.  For example, the first question is Fargo score for 8 chips, and the default is 460.  If you agree, just hit enter.  If not enter any Fargo score you think is appropriate.  You would enter 500 for example if you think a 500 Fargo or less should get 8 lives.  (chips)
+For each level of chips (8 through 3), enter the Fargo score which corresponds.  For example, the first question is Fargo score for 8 chips, and the default is 460.  If you agree, just hit enter.  If not enter any Fargo score you think is appropriate.  You would enter 500 for example if you think a 500 Fargo or less should get 8 lives.  (chips)
 ### 4 - Main Menu
 The next step would be to add table.  For each pool table you are using in the tournament, hit the A button and then a number for the table.
 ### 5 - Main Menu
